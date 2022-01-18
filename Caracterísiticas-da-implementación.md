@@ -1,0 +1,5 @@
+# Vista
+Aínda ser unha aplicación de consola, utilizo unha clase [`Vista`](https://github.com/xoko14/centroestudios-hibernate/blob/master/src/main/java/com/xoquin/centroestudios/view/View.java) para manexar o intercambio de datos entre o controlador e a consola e facilitar algunhas operacións básicas pero que poden levar a aparición de excepcións como por exemplo pedir un número. Ademáis, creei unha clase [`Tabla`](https://github.com/xoko14/centroestudios-hibernate/blob/master/src/main/java/com/xoquin/centroestudios/view/Table.java) para poder mostrar calquera obxecto obtido da base de datos dunha forma estética e incluso personalizable.
+
+# Controlador
+O [`controlador`](https://github.com/xoko14/centroestudios-hibernate/blob/master/src/main/java/com/xoquin/centroestudios/App.java) consta de un bloque switch que dependendo da opción escollida realiza a operación coa base de datos pertinente.
