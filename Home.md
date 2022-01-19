@@ -1,1 +1,1 @@
-Welcome to the centroestudios-hibernate wiki!
+Memoria do proxecto de xestión dunha base de datos con Hibernate para a asignatura de Acceso a Datos do ciclo de Desenvolvemento de Aplicacións Multiplataforma por Xoquín Pérez Blanco.
